@@ -1,0 +1,48 @@
+# Logs
+logs/
+*.log
+
+# PostgreSQL
+postgres-volume/
+
+# Node
+node_modules/
+
+# Build
+dist/
+build/
+
+# Temp
+tmp/
+temp/
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Environment
+.env
+.env.*
+# Node
+app/node_modules/
+
+# Logs
+logs/
+*.log
+
+# Uploads (opcional)
+app/uploads/
+
+# Ambiente
+app/.env
+app/.env.*
+
+# Build (opcional, se não quiser versionar)
+app/dist/
+
+# Banco em execução
+postgres-volume/

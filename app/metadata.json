@@ -1,0 +1,6 @@
+{
+  "name": "Tmax Desk Enterprise",
+  "description": "Enterprise-grade Service Desk platform for managing companies, departments, tickets, SLAs, knowledge bases, and custom ticket fields with integrated Power BI insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
