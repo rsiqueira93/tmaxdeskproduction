@@ -1,0 +1,15 @@
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   src/middleware/auth.middleware.ts
+	modified:   update.sh
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	src/middleware/auth.middleware.ts.2026-07-11-114216.bak
+	src/middleware/auth.middleware.ts.bak
+
+no changes added to commit (use "git add" and/or "git commit -a")

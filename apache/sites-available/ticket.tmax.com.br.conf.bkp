@@ -1,0 +1,21 @@
+<VirtualHost *:8081>
+
+ServerName ticket.tmax.com.br
+
+DocumentRoot /var/www/tmaxdesk
+
+<Directory /var/www/tmaxdesk>
+    Options Indexes FollowSymLinks
+    AllowOverride All
+    Require all granted
+</Directory>
+
+ProxyPreserveHost On
+
+ProxyPass /api http://127.0.0.1:3001/api
+ProxyPassReverse /api http://127.0.0.1:3001/api
+
+ErrorLog ${APACHE_LOG_DIR}/ticket_error.log
+CustomLog ${APACHE_LOG_DIR}/ticket_access.log combined
+
+</VirtualHost>

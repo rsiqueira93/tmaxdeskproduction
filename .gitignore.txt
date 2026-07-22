@@ -1,0 +1,29 @@
+# Logs
+logs/
+*.log
+
+# PostgreSQL
+postgres-volume/
+
+# Node
+node_modules/
+
+# Build
+dist/
+build/
+
+# Temp
+tmp/
+temp/
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Environment
+.env
+.env.*

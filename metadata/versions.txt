@@ -1,0 +1,32 @@
+===== SISTEMA =====
+ Static hostname: tmaxapp
+       Icon name: computer-desktop
+         Chassis: desktop 🖥️
+      Machine ID: 65e61ed60db3483798b8dcaf741ccd6f
+         Boot ID: a0b773dfda704c64b4416fbcbfc4c176
+    Product UUID: 4c4c4544-004e-5310-804c-c2c04f425833
+Operating System: Ubuntu 26.04 LTS
+          Kernel: Linux 7.0.0-27-generic
+    Architecture: x86-64
+ Hardware Vendor: Dell Inc.
+  Hardware Model: OptiPlex 3000
+ Hardware Serial: BNSLBX3
+    Hardware SKU: 0AC5
+Hardware Version: A03
+Firmware Version: 1.38.0
+   Firmware Date: Wed 2025-12-24
+    Firmware Age: 6month 4w
+
+===== NODE =====
+v24.17.0
+11.13.0
+
+===== DOCKER =====
+Docker version 29.6.1, build 8900f1d
+Docker Compose version v5.3.0
+
+===== POSTGRES =====
+
+===== APACHE =====
+Server version: Apache/2.4.66 (Ubuntu)
+Server built:   2026-07-06T15:33:20

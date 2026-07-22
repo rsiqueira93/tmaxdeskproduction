@@ -1,0 +1,73 @@
+[
+    {
+        "Id": "sha256:2203e6282d9e7de7c24d7da234e2a744fb325df366a3fd8ed940e8abbee39527",
+        "RepoTags": [
+            "postgres:17"
+        ],
+        "RepoDigests": [
+            "postgres@sha256:2203e6282d9e7de7c24d7da234e2a744fb325df366a3fd8ed940e8abbee39527"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-06-11T00:35:19.90477371Z",
+        "Config": {
+            "ExposedPorts": {
+                "5432/tcp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/lib/postgresql/17/bin",
+                "GOSU_VERSION=1.19",
+                "LANG=en_US.utf8",
+                "PG_MAJOR=17",
+                "PG_VERSION=17.10-1.pgdg13+1",
+                "PGDATA=/var/lib/postgresql/data"
+            ],
+            "Entrypoint": [
+                "docker-entrypoint.sh"
+            ],
+            "Cmd": [
+                "postgres"
+            ],
+            "Volumes": {
+                "/var/lib/postgresql/data": {}
+            },
+            "StopSignal": "SIGINT"
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 161237321,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:f4f8b983b714f130e2cff99176baa26352db6a55d3622e10ada40f2b4720a4eb",
+                "sha256:6a1bc77b182d385cd95ac9adf14f9b1b7643986b977f2a831a42f73d3669e990",
+                "sha256:c1ccdf6c6f832ae5ab6d1fc2427d0ab186b45266bd4ff2c1acbd7a2b3e7c36d9",
+                "sha256:fc916ded28c0d3c351f4c54bda21c20eada7fcb6074c858a2c4ff62ca3f9312c",
+                "sha256:6580df9c4c0522816e1ae545099c2c093b78904457401bc18f0798e088181c00",
+                "sha256:a35e4631f489189584e3df3d3a6627e16fd61ad58078966c9c9c56ebe8b4b2a1",
+                "sha256:54b58453dc6295d2cf933286520d1b87670b73656d4b561441ac88599d0d4d82",
+                "sha256:9d4db578f3a9bbcafb37ac885540e4a6c11f23a551f4ece3bab818a64560d77b",
+                "sha256:ff5f79a8ace63fdd21005fc20f42a045d533b75792f969e753b88c4887c7243a",
+                "sha256:15ca4e9875952f41a11cf0367254d9d59648710d24298bab9b5b8e9748f34820",
+                "sha256:26b1503df9c2e1f1e0fefacb335d2c9e71a27517537c31637e7aa0a71118735b",
+                "sha256:321113d402c25ed3e4453ceb697cdb05b05eddceb2f2bd2744b79a654fefcc2e",
+                "sha256:28a7bfb38d90273e35c1ff79bdef93019979f2e172f1a79e972f8d70d2eb8e88",
+                "sha256:7aa8a20d28cbeb730b8b827cd5d43d9be6defccb444fc377e8997ac895bfe079"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-06-19T18:41:29.010840966Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:2203e6282d9e7de7c24d7da234e2a744fb325df366a3fd8ed940e8abbee39527",
+            "size": 10237
+        },
+        "Identity": {
+            "Pull": [
+                {
+                    "Repository": "docker.io/library/postgres"
+                }
+            ]
+        }
+    }
+]

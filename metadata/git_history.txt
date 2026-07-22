@@ -1,0 +1,20 @@
+7bde760 chore(deploy): version update and deployment scripts
+2df9ca4 feat: add secure backup script and update gitignore
+b101e38 refactor: improve session management and stability
+90ff4d0 feat(auth): implement session-based authentication middleware
+8faeee2 refactor: remove mail queue system and update logout audit
+a0cbe9b fix: improve lookup logic for database seeding
+be75a29 refactor: remove unused ticket favorites and search api
+81fd37f refactor: remove MFA functionality
+6a41e56 feat: implement audit logging, MFA, and email queue
+2ac1471 feat(auth): implement password hashing and admin reset
+2c9537a feat(sla): implement service level agreement tracking
+eb87583 feat(tickets): add agent-side ticket creation
+aec5909 style: update portal UI to use CSS variables
+7179673 refactor: modularize services and enforce RBAC
+9a47fa6 feat: implement authorization and configuration services
+8ee26ca feat: implement authentication and security layers
+d00af85 feat: implement ticket deep linking and email enhancements
+6e79427 refactor: improve session restoration logic
+e5d2b8b feat: implement agent company permissions and optimize SSE
+bdd3c6c feat: optimize ticket logic and SSE stability
